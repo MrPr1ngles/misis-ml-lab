@@ -1,0 +1,12 @@
+.venv/
+**/.venv/
+
+catboost_info/
+**/catboost_info/
+
+.ipynb_checkpoints/
+
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
